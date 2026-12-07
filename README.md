@@ -4,7 +4,8 @@ I build tools for seismic interpretation, geophysical data analysis,
 and satellite imagery. My projects range from research prototypes
 to desktop and educational applications.
 
-[Website](https://foxrend.com) · [Telegram @ilya56044](https://t.me/ilya56044)
+[![Foxrend Website](https://img.shields.io/badge/FOXREND-WEBSITE-6D28D9?style=for-the-badge&labelColor=18181B)](https://foxrend.com)
+[![Telegram @ilya56044](https://img.shields.io/badge/Telegram-%40ilya56044-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=18181B)](https://t.me/ilya56044)
 
 ## Selected projects
 
