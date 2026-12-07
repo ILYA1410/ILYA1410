@@ -1,8 +1,10 @@
 **MSc in Geology, Moscow State University**
 
-Build tools for seismic interpretation, geophysical data analysis,
+I build tools for seismic interpretation, geophysical data analysis,
 and satellite imagery. My projects range from research prototypes
 to desktop and educational applications.
+
+[Website](https://foxrend.com) · [Telegram @ilya56044](https://t.me/ilya56044)
 
 ## Selected projects
 
@@ -15,9 +17,23 @@ to desktop and educational applications.
 
 ## Tools and methods
 
+### Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
+![Go](https://img.shields.io/badge/Go-007D9C?logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+
+### Infrastructure and machine learning
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-E55B00?logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 
 <details>
 <summary>Seismic interpretation and machine learning</summary>
@@ -27,4 +43,3 @@ to desktop and educational applications.
 - Visualization of direct and refracted seismic arrivals.
 
 </details>
-
